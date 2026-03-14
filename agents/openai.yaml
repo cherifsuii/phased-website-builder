@@ -1,0 +1,4 @@
+interface:
+  display_name: "Phased Website Builder"
+  short_description: "Build websites through eight gated design phases"
+  default_prompt: "Use $phased-website-builder to design this website one approved phase at a time."
